@@ -8,3 +8,10 @@ model:
   n_estimators: 300
   max_depth: null
   n_jobs: -1
+dnn:
+  hidden_dims: [128, 64, 32]
+  dropout_rate: 0.2
+  learning_rate: 0.001
+  batch_size: 32
+  epochs: 200
+  early_stop_patience: 15
